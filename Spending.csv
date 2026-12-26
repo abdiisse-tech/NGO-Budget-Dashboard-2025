@@ -1,0 +1,193 @@
+Month,Programme,Category,Budget,Actual
+2025-01-01,Health,Personnel,4400,3872
+2025-01-01,Health,Supplies,3300,3333
+2025-01-01,Health,Transport,2200,2398
+2025-01-01,Health,Operations,1100,1023
+2025-01-01,Education,Personnel,3200,3040
+2025-01-01,Education,Supplies,2400,2184
+2025-01-01,Education,Transport,1600,1856
+2025-01-01,Education,Operations,800,800
+2025-01-01,Water & sanitation,Personnel,4000,4080
+2025-01-01,Water & sanitation,Supplies,3000,2940
+2025-01-01,Water & sanitation,Transport,2000,2120
+2025-01-01,Water & sanitation,Operations,1000,900
+2025-01-01,Food security,Personnel,5200,4784
+2025-01-01,Food security,Supplies,3900,3432
+2025-01-01,Food security,Transport,2600,2938
+2025-01-01,Food security,Operations,1300,1261
+2025-02-01,Health,Personnel,4500,4050
+2025-02-01,Health,Supplies,3400,3502
+2025-02-01,Health,Transport,2300,2553
+2025-02-01,Health,Operations,1200,1140
+2025-02-01,Education,Personnel,3300,3201
+2025-02-01,Education,Supplies,2500,2325
+2025-02-01,Education,Transport,1700,1717
+2025-02-01,Education,Operations,900,918
+2025-02-01,Water & sanitation,Personnel,4100,4264
+2025-02-01,Water & sanitation,Supplies,3100,3100
+2025-02-01,Water & sanitation,Transport,2100,2268
+2025-02-01,Water & sanitation,Operations,1100,1012
+2025-02-01,Food security,Personnel,5300,4982
+2025-02-01,Food security,Supplies,4000,3600
+2025-02-01,Food security,Transport,2700,3105
+2025-02-01,Food security,Operations,1400,1386
+2025-03-01,Health,Personnel,4600,4232
+2025-03-01,Health,Supplies,3500,3080
+2025-03-01,Health,Transport,2400,2712
+2025-03-01,Health,Operations,1300,1261
+2025-03-01,Education,Personnel,3400,3366
+2025-03-01,Education,Supplies,2600,2470
+2025-03-01,Education,Transport,1800,1854
+2025-03-01,Education,Operations,1000,1040
+2025-03-01,Water & sanitation,Personnel,4200,3738
+2025-03-01,Water & sanitation,Supplies,3200,3264
+2025-03-01,Water & sanitation,Transport,2200,2420
+2025-03-01,Water & sanitation,Operations,1200,1128
+2025-03-01,Food security,Personnel,5400,5184
+2025-03-01,Food security,Supplies,4100,3772
+2025-03-01,Food security,Transport,2800,2800
+2025-03-01,Food security,Operations,1500,1515
+2025-04-01,Health,Personnel,4400,4136
+2025-04-01,Health,Supplies,3300,2970
+2025-04-01,Health,Transport,2200,2530
+2025-04-01,Health,Operations,1100,1089
+2025-04-01,Education,Personnel,3200,3232
+2025-04-01,Education,Supplies,2400,2328
+2025-04-01,Education,Transport,1600,1680
+2025-04-01,Education,Operations,800,712
+2025-04-01,Water & sanitation,Personnel,4000,3640
+2025-04-01,Water & sanitation,Supplies,3000,3120
+2025-04-01,Water & sanitation,Transport,2000,2240
+2025-04-01,Water & sanitation,Operations,1000,960
+2025-04-01,Food security,Personnel,5200,5096
+2025-04-01,Food security,Supplies,3900,3666
+2025-04-01,Food security,Transport,2600,2652
+2025-04-01,Food security,Operations,1300,1339
+2025-05-01,Health,Personnel,4700,4512
+2025-05-01,Health,Supplies,3600,3312
+2025-05-01,Health,Transport,2500,2500
+2025-05-01,Health,Operations,1400,1414
+2025-05-01,Education,Personnel,3500,3605
+2025-05-01,Education,Supplies,2700,2673
+2025-05-01,Education,Transport,1900,2033
+2025-05-01,Education,Operations,1100,1001
+2025-05-01,Water & sanitation,Personnel,4300,3999
+2025-05-01,Water & sanitation,Supplies,3300,2937
+2025-05-01,Water & sanitation,Transport,2300,2622
+2025-05-01,Water & sanitation,Operations,1300,1274
+2025-05-01,Food security,Personnel,5500,5500
+2025-05-01,Food security,Supplies,4200,4032
+2025-05-01,Food security,Transport,2900,3016
+2025-05-01,Food security,Operations,1600,1408
+2025-06-01,Health,Personnel,4600,4508
+2025-06-01,Health,Supplies,3500,3290
+2025-06-01,Health,Transport,2400,2448
+2025-06-01,Health,Operations,1300,1339
+2025-06-01,Education,Personnel,3400,2992
+2025-06-01,Education,Supplies,2600,2626
+2025-06-01,Education,Transport,1800,1962
+2025-06-01,Education,Operations,1000,930
+2025-06-01,Water & sanitation,Personnel,4200,3990
+2025-06-01,Water & sanitation,Supplies,3200,2912
+2025-06-01,Water & sanitation,Transport,2200,2552
+2025-06-01,Water & sanitation,Operations,1200,1200
+2025-06-01,Food security,Personnel,5400,5508
+2025-06-01,Food security,Supplies,4100,4018
+2025-06-01,Food security,Transport,2800,2968
+2025-06-01,Food security,Operations,1500,1350
+2025-07-01,Health,Personnel,4900,4900
+2025-07-01,Health,Supplies,3800,3648
+2025-07-01,Health,Transport,2700,2808
+2025-07-01,Health,Operations,1600,1408
+2025-07-01,Education,Personnel,3700,3330
+2025-07-01,Education,Supplies,2900,2987
+2025-07-01,Education,Transport,2100,2331
+2025-07-01,Education,Operations,1300,1235
+2025-07-01,Water & sanitation,Personnel,4500,4770
+2025-07-01,Water & sanitation,Supplies,3500,3570
+2025-07-01,Water & sanitation,Transport,2500,2750
+2025-07-01,Water & sanitation,Operations,1500,1665
+2025-07-01,Food security,Personnel,5700,5928
+2025-07-01,Food security,Supplies,4400,4400
+2025-07-01,Food security,Transport,3100,3348
+2025-07-01,Food security,Operations,1800,1656
+2025-08-01,Health,Personnel,4800,4896
+2025-08-01,Health,Supplies,3700,3626
+2025-08-01,Health,Transport,2600,2756
+2025-08-01,Health,Operations,1500,1350
+2025-08-01,Education,Personnel,3600,3312
+2025-08-01,Education,Supplies,2800,2464
+2025-08-01,Education,Transport,2000,2260
+2025-08-01,Education,Operations,1200,1164
+2025-08-01,Water & sanitation,Personnel,4400,4752
+2025-08-01,Water & sanitation,Supplies,3400,3536
+2025-08-01,Water & sanitation,Transport,2400,2688
+2025-08-01,Water & sanitation,Operations,1400,1582
+2025-08-01,Food security,Personnel,5600,4984
+2025-08-01,Food security,Supplies,4300,4386
+2025-08-01,Food security,Transport,3000,3300
+2025-08-01,Food security,Operations,1700,1598
+2025-09-01,Health,Personnel,4500,4680
+2025-09-01,Health,Supplies,3400,3400
+2025-09-01,Health,Transport,2300,2484
+2025-09-01,Health,Operations,1200,1104
+2025-09-01,Education,Personnel,3300,3102
+2025-09-01,Education,Supplies,2500,2250
+2025-09-01,Education,Transport,1700,1955
+2025-09-01,Education,Operations,900,891
+2025-09-01,Water & sanitation,Personnel,4100,4510
+2025-09-01,Water & sanitation,Supplies,3100,3286
+2025-09-01,Water & sanitation,Transport,2100,2394
+2025-09-01,Water & sanitation,Operations,1100,1078
+2025-09-01,Food security,Personnel,5300,4823
+2025-09-01,Food security,Supplies,4000,4160
+2025-09-01,Food security,Transport,2700,3024
+2025-09-01,Food security,Operations,1400,1344
+2025-10-01,Health,Personnel,4400,3916
+2025-10-01,Health,Supplies,3300,3366
+2025-10-01,Health,Transport,2200,2420
+2025-10-01,Health,Operations,1100,1034
+2025-10-01,Education,Personnel,3200,3072
+2025-10-01,Education,Supplies,2400,2208
+2025-10-01,Education,Transport,1600,1600
+2025-10-01,Education,Operations,800,808
+2025-10-01,Water & sanitation,Personnel,4000,4480
+2025-10-01,Water & sanitation,Supplies,3000,3240
+2025-10-01,Water & sanitation,Transport,2000,2320
+2025-10-01,Water & sanitation,Operations,1000,1000
+2025-10-01,Food security,Personnel,5200,4836
+2025-10-01,Food security,Supplies,3900,3471
+2025-10-01,Food security,Transport,2600,2964
+2025-10-01,Food security,Operations,1300,1274
+2025-11-01,Health,Personnel,4600,4186
+2025-11-01,Health,Supplies,3500,3640
+2025-11-01,Health,Transport,2400,2688
+2025-11-01,Health,Operations,1300,1248
+2025-11-01,Education,Personnel,3400,3332
+2025-11-01,Education,Supplies,2600,2444
+2025-11-01,Education,Transport,1800,1836
+2025-11-01,Education,Operations,1000,1030
+2025-11-01,Water & sanitation,Personnel,4200,4074
+2025-11-01,Water & sanitation,Supplies,3200,3520
+2025-11-01,Water & sanitation,Transport,2200,2596
+2025-11-01,Water & sanitation,Operations,1200,1224
+2025-11-01,Food security,Personnel,5400,5130
+2025-11-01,Food security,Supplies,4100,3731
+2025-11-01,Food security,Transport,2800,3248
+2025-11-01,Food security,Operations,1500,1500
+2025-12-01,Health,Personnel,4800,4464
+2025-12-01,Health,Supplies,3700,3293
+2025-12-01,Health,Transport,2600,2964
+2025-12-01,Health,Operations,1500,1470
+2025-12-01,Education,Personnel,3600,3600
+2025-12-01,Education,Supplies,2800,2688
+2025-12-01,Education,Transport,2000,2080
+2025-12-01,Education,Operations,1200,1056
+2025-12-01,Water & sanitation,Personnel,4400,4356
+2025-12-01,Water & sanitation,Supplies,3400,3808
+2025-12-01,Water & sanitation,Transport,2400,2880
+2025-12-01,Water & sanitation,Operations,1400,1456
+2025-12-01,Food security,Personnel,5600,5432
+2025-12-01,Food security,Supplies,4300,3999
+2025-12-01,Food security,Transport,3000,3030
+2025-12-01,Food security,Operations,1700,1734
